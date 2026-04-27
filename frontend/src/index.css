@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --school-blue: #1B4F72;
+    --school-green: #27AE60;
+    --school-gold: #F1C40F;
+    --school-blue-light: #2E86C1;
+    --school-green-light: #58D68D;
+    --school-gold-light: #F9E154;
+    --bg-main: #F8FAFC;
+    --bg-paper: #FFFFFF;
+    --bg-subtle: #F1F5F9;
+    --text-primary: #1E293B;
+    --text-secondary: #475569;
+    --text-muted: #94A3B8;
+}
+
+body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Nunito', sans-serif;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+@layer base {
+    :root {
+        --background: 210 40% 98%;
+        --foreground: 215 25% 17%;
+        --card: 0 0% 100%;
+        --card-foreground: 215 25% 17%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 215 25% 17%;
+        --primary: 204 61% 28%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 145 63% 42%;
+        --secondary-foreground: 0 0% 100%;
+        --muted: 210 40% 96%;
+        --muted-foreground: 215 16% 47%;
+        --accent: 48 87% 51%;
+        --accent-foreground: 215 25% 17%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 214 32% 91%;
+        --input: 214 32% 91%;
+        --ring: 204 61% 28%;
+        --radius: 0.75rem;
+        --chart-1: 204 61% 28%;
+        --chart-2: 145 63% 42%;
+        --chart-3: 48 87% 51%;
+        --chart-4: 199 89% 48%;
+        --chart-5: 27 87% 67%;
+    }
+
+    body {
+        background-color: hsl(var(--background));
+        color: hsl(var(--foreground));
+    }
+
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"]>* {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+    }
+}
